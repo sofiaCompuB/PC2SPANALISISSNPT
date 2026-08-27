@@ -1,0 +1,37 @@
+<!-- Ejercicio 5 numeros  -->
+ <!-- SNPT -->
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Elemento raiz que engloba la lista de numeros SNPT-->
+<numeros>
+
+  <!-- Numero 1 SNPT -->
+  <numero palabra="uno">1</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+  <!--Cambiado por uno unico, palabra -->
+  <!-- Numero 2 SNPT-->
+  <numero palabra="dos">22</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+  <!--Cambiado por uno unico, palabra -->
+  <!-- Numero 3 SNPT -->
+  <numero palabra="seis">666666</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+  <!--Cambiado por uno unico, palabra -->
+  <!-- Numero 4 SNPT-->
+  <numero palabra="clave">13</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+ <!--Cambiado por uno unico, palabra -->
+  <!-- Numero 5 SNPT -->
+  <numero palabra="tres">333</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+  <!--Cambiado por uno unico, palabra -->
+  <!-- Numero 6 SNPT-->
+  <numero palabra="cuatro">444</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+  <!--Cambiado por uno unico, palabra -->
+  <!-- Numero 7 SNPT -->
+  <numero palabra="cinco">55</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+  <!--Cambiado por uno unico, palabra -->
+  <!-- Numero 8 SNPT -->
+  <numero palabra="siete">7777</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+  <!--Cambiado por uno unico, palabra -->
+  <!-- Numero 9 SNPT -->
+  <numero palabra="ocho">88</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+  <!--Cambiado por uno unico, palabra -->
+  <!-- Numero 10 SNPT) -->
+  <numero palabra="nueve">9999999</numero> <!--Atributo letra duplicado multiples veces por etiqueta -->
+  <!--Cambiado por uno unico, palabra -->
+</numeros>

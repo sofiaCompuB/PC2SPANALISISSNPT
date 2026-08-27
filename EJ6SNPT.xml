@@ -1,0 +1,50 @@
+<!-- Ejercicio 6 pedido de computacion -->
+ <!-- SNPT -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<pedido numero="PED-001" fecha="2026-08-20" prioridad="urgente">
+  <!-- Informacion de la persona que realiza el pedido SNPT -->
+  <cliente>
+    <nombre>Carlos</nombre>
+    <apellidos>Mendez Lopez</apellidos>
+  </cliente>
+  <!-- Direccion utilizada para entregar los productos SNPT-->
+  <direccionEnvio>
+    <calle>Avenida Reforma</calle>
+    <numero>45</numero>
+    <zona>10</zona>
+    <ciudad>Ciudad de Guatemala</ciudad>
+    <codigoPostal>01010</codigoPostal>
+    <!-- Persona autorizada para recibir el pedido SNPT -->
+    <receptor>Sofia Nohemy Patzan Tzun</receptor> <!-- Se modifica el nombre  SNPT--> 
+  </direccionEnvio>
+  <!-- Direccion utilizada para realizar la factura SNPT  -->
+  <direccionFacturacion>
+    <calle>12 Calle</calle>
+    <numero>8-25</numero>
+    <zona>7</zona>
+    <ciudad>Ciudad de Guatemala</ciudad>
+    <codigoPostal>01007</codigoPostal>
+  </direccionFacturacion>
+  <!-- Lista de productos solicitados SNPT-->
+  <productos>
+    <!-- El codigo del producto se maneja como atributo SNPT-->
+    <producto codigo="LP-2450" cantidad="1">
+      <nombre>Computadora portatil</nombre>
+      <!-- Caracteristicas especificas del equipo SNPT-->
+      <caracteristicas>
+        <memoriaRAM unidad="GB">16</memoriaRAM>
+        <almacenamiento tipo="SSD" unidad="GB">512</almacenamiento>
+      </caracteristicas>
+      <precio moneda="GTQ">6850.00</precio>
+    </producto>
+    <producto codigo="USB-064" cantidad="2">
+      <nombre>Memoria USB</nombre>
+      <capacidad unidad="GB">64</capacidad>
+      <precio moneda="GTQ">75.50</precio>
+    </producto>
+  </productos>
+  <!-- Informacion adicional proporcionada por el cliente SNPT   -->
+  <observaciones>Necesita recibir el pedido lo antes posible porque comenzara un nuevo trabajo.</observaciones>
+</pedido>

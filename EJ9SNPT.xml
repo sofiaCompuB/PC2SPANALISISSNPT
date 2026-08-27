@@ -1,0 +1,47 @@
+<!-- Ejercicio 8 pedido de muebles-->
+ <!-- SNPT -->
+
+ <?xml version="1.0" encoding="UTF-8"?>
+<pedido fecha="2026-06-02">
+  <!-- Informacion de la persona que realiza el pedido SNPT-->
+  <cliente>
+    <nombre>Maria Fernanda</nombre>
+    <apellidos>Lopez Castillo</apellidos>
+  </cliente>
+  <!-- Direccion utilizada para entregar los productos SNPT -->
+  <direccionEnvio>
+    <calle>20 Calle</calle>
+    <numero>5-60</numero>
+    <zona>10</zona>
+    <ciudad>Guatemala</ciudad>
+    <codigoPostal>01010</codigoPostal>
+    <!-- Persona autorizada para recibir el pedido SNPT-->
+    <receptor>Sofia Nohemy Patzan Tzun</receptor>
+  </direccionEnvio>
+  <!-- Direccion utilizada para realizar la factura SNPT -->
+  <direccionFacturacion>
+    <calle>Avenida Petapa</calle>
+    <numero>35-10</numero>
+    <zona>12</zona>
+    <ciudad>Guatemala</ciudad>
+    <codigoPostal>01012</codigoPostal>
+  </direccionFacturacion>
+  <!-- Lista de productos solicitados SNPT-->
+  <productos>
+    <!-- El codigo del producto se maneja como atributo SNPT-->
+    <producto codigo="ESC-440" cantidad="1">
+      <nombre>Escritorio</nombre>  <!-- Nombre del producto SNPT-->
+      <material>madera</material>
+      <color>cafe</color> <!-- color de la madera SNPT-->
+      <precio moneda="GTQ">1250.00</precio>  <!-- precio del producto SNPT-->
+    </producto>
+    <producto codigo="SIL-220" cantidad="4">
+      <nombre>Silla</nombre> <!-- Nombre del producto SNPT -->
+      <material>metal y tela</material>
+      <color>negro</color>  <!-- color de la madera SNPT-->
+      <precio moneda="GTQ">375.00</precio>   <!-- precio del producto SNPT-->
+    </producto>
+  </productos>
+  <!-- Informacion adicional proporcionada por el cliente SNPT -->
+  <observaciones>Por favor verificar que los muebles no tengan danos antes de enviarlos.</observaciones>
+</pedido>

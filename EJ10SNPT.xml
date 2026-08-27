@@ -1,0 +1,47 @@
+<!-- Ejercicio 10 pedido de electrodomesticos-->
+ <!-- SNPT -->
+
+ <?xml version="1.0" encoding="UTF-8"?>
+<pedido fecha="2026-07-18">
+  <!-- Informacion de la persona que realiza el pedido SNPT -->
+  <cliente>
+    <nombre>Ricardo</nombre>
+    <apellidos>Morales Diaz</apellidos>
+  </cliente>
+  <!-- Direccion utilizada para entregar los productos SNPT -->
+  <direccionEnvio>
+    <calle>3a Avenida</calle>
+    <numero>7-55</numero>
+    <zona>2</zona>
+    <ciudad>Mixco</ciudad>
+    <codigoPostal>01057</codigoPostal>
+    <!-- Persona autorizada para recibir el pedido SNPT -->
+    <receptor>Sofia Nohemy Patzan Tzun</receptor>
+  </direccionEnvio>
+  <!-- Direccion utilizada para realizar la factura SNPT-->
+  <direccionFacturacion>
+    <calle>8a Calle</calle>
+    <numero>10-22</numero>
+    <zona>1</zona>
+    <ciudad>Mixco</ciudad>
+    <codigoPostal>01057</codigoPostal>
+  </direccionFacturacion>
+  <!-- Lista de productos solicitados SNPT -->
+  <productos>
+    <!-- El codigo del producto se maneja como atributo SNPT -->
+    <producto codigo="REF-140G" cantidad="1"> 
+      <nombre>Refrigeradora</nombre>  <!--nombre del producto SNPT -->
+      <capacidad unidad="pies3">14</capacidad>
+      <color>gris</color>  <!--color del producto-->
+      <precio moneda="GTQ">4850.00</precio> <!--Precio del producto SNPT -->
+    </producto>
+    <producto codigo="MIC-1000" cantidad="1">
+      <nombre>Microondas</nombre> <!--nombre del producto SNPT -->
+      <potencia unidad="W">1000</potencia>
+      <color>negro</color> <!--color del producto SNPT-->
+      <precio moneda="GTQ">950.00</precio> <!--Precio del producto SNPT -->
+    </producto>
+  </productos>
+  <!-- Informacion adicional proporcionada por el cliente SNPT -->
+  <observaciones>Necesito que la entrega sea durante la manana.</observaciones>
+</pedido>

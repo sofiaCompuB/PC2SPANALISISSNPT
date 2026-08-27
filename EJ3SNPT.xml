@@ -1,0 +1,89 @@
+<!-- Ejercicio 3 figuras  -->
+ <!-- SNPT -->
+ 
+ <?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Elemento raiz que engloba todas las figuras geometricas SNPT-->
+<figuras>
+
+  <!-- Figura 1: Cuadrado SNPT-->
+  <figura tipo="plana"> </lados 4> <!--Mezclan el nombre de cierre con el valor 
+  deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT-->
+    <nombre>cuadrado</nombre>
+    <lados>4</lados>
+  </figura>
+
+  <!-- Figura 2: Triangulo SNPT-->
+  <figura tipo="plana"><!--Mezclan el nombre de cierre con el valor
+   deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT-->
+    <nombre>triangulo</nombre>
+    <lados>3</lados>
+  </figura>
+
+  <!-- Figura 3: Cubo SNPT -->
+  <figura tipo="tridimensional"><!--Mezclan el nombre de cierre con el valor deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT-->
+    <nombre>cubo</nombre>
+    <aristas>12</aristas>
+    <!-- Numero de caras SNPT -->
+    <caras>6</caras>
+  </figura>
+
+  <!-- Figura 4: Circulo SNPT -->
+  <figura tipo="plana"><!--Mezclan el nombre de cierre con el valor deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT-->
+    <nombre>circulo</nombre>
+
+    <lados>0</lados>
+  </figura>
+
+  <!-- Figura 5: Pentagono SNPT-->
+  <figura tipo="plana"><!--Mezclan el nombre de cierre con el valor deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT -->
+    <nombre>pentagono</nombre>
+
+    <lados>5</lados>
+  </figura>
+
+  <!-- Figura 6: Hexagono SNPT -->
+  <figura tipo="plana"><!--Mezclan el nombre de cierre con el valor deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT -->
+    <nombre>hexagono</nombre>
+    
+    <lados>6</lados>
+  </figura>
+
+  <!-- Figura 7: Rectangulo SNPT -->
+  <figura tipo="plana"><!--Mezclan el nombre de cierre con el valor deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT-->
+    <nombre>rectangulo</nombre>
+  
+    <lados>4</lados>
+  </figura>
+
+  <!-- Figura 8: Esfera SNPT-->
+  <figura tipo="tridimensional"><!--Mezclan el nombre de cierre con el valor deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT -->
+    <nombre>esfera</nombre>
+    <caras>1</caras>
+  </figura>
+
+  <!-- Figura 9: Piramide SNPT-->
+  <figura tipo="tridimensional"><!--Mezclan el nombre de cierre con el valor deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT-->
+    <nombre>piramide cuadrangular</nombre>
+    <!-- Numero de aristas SNPT -->
+    <aristas>8</aristas>
+    <caras>5</caras>
+  </figura>
+
+  <!-- Figura 10: Cilindro SNPT-->
+  <figura tipo="tridimensional"><!--Mezclan el nombre de cierre con el valor deben abrirse y cerrarse correctamente-->
+    <!-- Nombre de la figura SNPT -->
+    <nombre>cilindro</nombre>
+    <caras>3</caras>
+  </figura>
+
+</figuras>

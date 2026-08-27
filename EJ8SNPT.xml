@@ -1,0 +1,54 @@
+<!-- Ejercicio 8 pedido de ferreteria -->
+ <!-- SNPT -->
+
+ <?xml version="1.0" encoding="UTF-8"?>
+<pedido fecha="2026-03-12">
+  <!-- Informacion de la persona que realiza el pedido SNPT-->
+  <cliente>
+    <nombre>Jose Antonio</nombre>
+    <apellidos>Garcia Soto</apellidos>
+  </cliente>
+  <!-- Direccion utilizada para entregar los productos SNPT-->
+  <direccionEnvio>
+    <calle>4a Calle</calle>
+    <numero>16-42</numero>
+    <zona>3</zona>
+    <ciudad>Escuintla</ciudad>
+    <codigoPostal>05001</codigoPostal>
+    <!-- Persona autorizada para recibir el pedido SNPT -->
+    <receptor>Sofia Nohemy Patzan Tzun</receptor>
+  </direccionEnvio>
+  <!-- Direccion utilizada para realizar la factura SNPT -->
+  <direccionFacturacion>
+    <calle>4a Calle</calle>
+    <numero>16-42</numero>
+    <zona>3</zona>
+    <ciudad>Escuintla</ciudad>
+    <codigoPostal>05001</codigoPostal>
+  </direccionFacturacion>
+  <!-- Lista de productos solicitados SNPT -->
+  <productos>
+    <!-- El codigo del producto se maneja como atributo SNPT -->
+    <producto codigo="CEM-425" cantidad="5">
+      <nombre>Cemento</nombre>
+      <peso unidad="kg">42.5</peso> <!-- Informacion SNPT-->
+      <precio moneda="GTQ">82.50</precio> <!-- precio del producto SNPT -->
+    </producto>
+    <producto codigo="PVC-050" cantidad="10">
+      <nombre>Tubo PVC</nombre>
+      <diametro unidad="pulgadas">0.5</diametro> <!-- Informacion SNPT-->
+      <precio moneda="GTQ">18.90</precio> <!-- precio del producto SNPT -->
+    </producto>
+    <producto codigo="TAL-E500" cantidad="1">
+      <nombre>Taladro</nombre>
+      <potencia unidad="W">500</potencia> <!-- Informacion SNPT -->
+      <alimentacion>electrica</alimentacion> <!-- Informacion SNPT-->
+      <precio moneda="GTQ">650.00</precio> <!-- precio del producto SNPT -->
+    </producto>
+  </productos>
+  <!-- Informacion adicional proporcionada por el cliente SNPT -->
+  <observaciones>Necesito el pedido para el proximo sabado.</observaciones>
+</pedido>
+
+
+ 

@@ -1,0 +1,42 @@
+<!-- Ejercicio 11 VENTA DE HERRAMIENTAS PARA JARDINERIA-->
+ <!-- SNPT -->
+
+ <?xml version="1.0" encoding="UTF-8"?>
+<pedido fecha="2011-09-15" prioridad="urgente">
+  <!-- Informacion de la persona que realiza el pedido SNPT-->
+  <cliente>
+    <nombre>Roberto</nombre>
+    <apellidos>Movilla</apellidos>
+  </cliente>
+  <!-- Direccion utilizada para entregar los productos SNPT -->
+  <direccionEnvio>
+    <calle>Plaza de la Duquesa</calle>
+    <numero>12</numero>
+    <ciudad>Albacete</ciudad>
+    <codigoPostal>05020</codigoPostal>
+    <!-- Persona autorizada para recibir el pedido SNPT-->
+    <receptor>Sofia Patzan Tzun</receptor> <!-- NOMBRE DEL RECEPTOR-->
+  </direccionEnvio>
+  <!-- Direccion utilizada para realizar la factura SNPT-->
+  <direccionFacturacion>
+    <calle>General Ricardos</calle>
+    <numero>56</numero>
+    <ciudad>Madrid</ciudad>
+    <codigoPostal>28055</codigoPostal>
+  </direccionFacturacion>
+  <!-- Lista de productos solicitados SNPT-->
+  <productos>
+    <!-- El codigo del producto se maneja como atributo SNPT-->
+    <producto codigo="872-AA" cantidad="1">
+      <nombre>Cortadora de cesped</nombre>  <!-- Nombre del productoSNPT -->
+      <tipo>electrica</tipo>
+      <precio moneda="EUR">148.95</precio>  <!-- precio del producto SNPT -->
+    </producto>
+    <producto codigo="926-FH" cantidad="3">
+      <nombre>Podadora para setos</nombre>  <!-- Nombre del producto SNPT -->
+      <precio moneda="EUR">7.98</precio> <!-- precio del producto SNPT-->
+    </producto>
+  </productos>
+  <!-- Informacion adicional proporcionada por el cliente SNPT -->
+  <observaciones>Es urgente, por favor, el cesped esta muy alto</observaciones>
+</pedido>

@@ -1,0 +1,40 @@
+<!-- Ejercicio 2 vehiculos  -->
+ <!-- SNPT -->
+
+<?xml version="1.0" encoding="UTF-8" ?> <!--Corregir versiOn a version, encodin a encoding,
+ y cerrar la etiqueta con ?>--> 
+
+<!-- Elemento raIz que engloba todas las categorIas de vehIculos SNPT--> 
+<vehiculos>
+
+  <terrestres>
+    <!-- Vehiculo terrestre 1 SNPT-->
+    <vehiculo>bicicleta</vehiculo>
+    <!-- Vehiculo terrestre 2 SNPT-->
+    <vehiculo>coche</vehiculo>
+    <!-- Vehiculo terrestre 3 SNPT -->
+    <vehiculo>tractor</vehiculo>
+    <!-- Vehiculo terrestre 4 SNPT -->
+    <vehiculo>motocicleta</vehiculo>
+    <!-- Vehiculo terrestre 5 SNPT-->
+    <vehiculo>camiOn</vehiculo>
+  </terrestres>
+
+ <!--acuaticos-->
+  <acuaticos>
+    <!--  acuAtico 1 SNPT-->
+    <vehiculo>canoa</vehiculo>
+    <!--  acuAtico 2 SNPT-->
+    <vehiculo>barco</vehiculo>
+  </acuaticos>
+
+  <!-- CategorIa de aEreos SNPT -->
+  <aereos>
+    <!-- VehIculo 1 SNPT-->
+    <vehiculo>avioneta</vehiculo>
+    <!-- VehIculo  2 SNPT-->
+    <vehiculo>helicOptero</vehiculo>
+    <!-- VehIculo  3 SNPT -->
+    <vehiculo>globo aerostAtico</vehiculo>
+  </aereos>
+</vehiculos>

@@ -1,0 +1,55 @@
+<!-- Ejercicio 1 6de frutas -->
+ <!-- SNPT -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<frutas>  <!--< fruta > debe ser <fruta>-->
+ <!--debe tener una sola etiqueta raiz como aca <frutas>-->
+    <!-- Primera fruta SNPT-->
+    <fruta>
+        <nombre>cereza</nombre>
+    </fruta> <!--Las etiquetas deben cerrarse con /-->
+
+    <!--  Segunda fruta SNPT -->
+    <fruta><!--< fruta > debe ser <fruta>-->
+        <nombre>naranja</nombre>
+    </fruta><!--Las etiquetas deben cerrarse con /-->
+
+
+    <!--  Tercera fruta SNPT-->
+    <fruta><!--< fruta > debe ser <fruta>-->
+        <nombre>manzana</nombre>
+    </fruta><!--Las etiquetas deben cerrarse con /-->
+
+
+    <!-- Cuarta fruta SNPT-->
+    <fruta><!--< fruta > debe ser <fruta>-->
+        <nombre>banana</nombre>
+    </fruta><!--Las etiquetas deben cerrarse con /-->
+
+
+    <!-- Quinta fruta SNPT -->
+    <fruta><!--< fruta > debe ser <fruta>-->
+        <nombre>fresa</nombre>
+    </fruta><!--Las etiquetas deben cerrarse con /-->
+
+
+    <!-- Sexta fruta SNPT-->
+    <fruta><!--< fruta > debe ser <fruta>-->
+        <nombre>sandía</nombre>
+    </fruta><!--Las etiquetas deben cerrarse con /-->
+
+
+    <!--  Séptima fruta SNPT-->
+    <fruta><!--< fruta > debe ser <fruta>-->
+        <nombre>piña</nombre>
+    </fruta><!--Las etiquetas deben cerrarse con /-->
+
+
+    <!-- Octava frutaSNPT -->
+    <fruta><!--< fruta > debe ser <fruta>-->
+        <nombre>mango</nombre>
+    </fruta><!--Las etiquetas deben cerrarse con /-->
+
+</frutas>

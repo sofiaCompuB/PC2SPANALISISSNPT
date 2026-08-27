@@ -1,0 +1,38 @@
+<!-- Ejercicio 4 triangulos  -->
+ <!-- SNPT -->
+
+ <?xml version="1.0" encoding="UTF-8"?> <!-- version="1,0" Y la version usa punto (1.0) -->
+<!-- Elemento raiz que engloba la lista de triangulosSNPT -->
+<triangulos>
+
+  <!-- Triangulo 1 SNPT-->
+  <triangulo base="7" altura="5" /> <!--Atributos pegados sin espacio base="7"altura="5"-->
+
+  <!-- Triangulo 2 SNPT -->
+  <triangulo base="2" altura="6" /> <!--Atributos pegados sin espacio--> 
+
+  <!-- Triangulo 3 SNPT -->
+  <triangulo base="3" altura="3" /> <!--Atributos pegados sin espacio--> 
+
+  <!-- Triangulo 4 SNPT -->
+  <triangulo base="4" altura="8" /> <!--Atributos pegados sin espacio--> 
+
+  <!-- Triangulo 5 SNPT -->
+  <triangulo base="10" altura="2" /> <!--Atributos pegados sin espacio--> 
+
+  <!-- Triangulo 6 SNPT -->
+  <triangulo base="5" altura="5" /> <!--Atributos pegados sin espacio--> 
+
+  <!-- Triangulo 7 SNPT -->
+  <triangulo base="8" altura="12" /> <!--Atributos pegados sin espacio--> 
+
+  <!-- Triangulo 8 SNPT -->
+  <triangulo base="6" altura="9" /> <!--Atributos pegados sin espacio--> 
+
+  <!-- Triangulo 9 SNPT -->
+  <triangulo base="1" altura="4" /> <!--Atributos pegados sin espacio--> 
+
+  <!-- Triangulo 10 SNPT -->
+  <triangulo base="9" altura="7" /> <!--Atributos pegados sin espacio--> 
+
+</triangulos> <!-- Sin etiquetas de cierre --> 
